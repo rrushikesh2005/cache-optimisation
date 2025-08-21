@@ -1,0 +1,6 @@
+Enter input as <mode> <num>
+<mode> can be i (insert), d (delete), m (get max)
+<num> is required only for mode i, and represents the number to be inserted
+Enter input as <mode> <num>
+<mode> can be i (insert), d (delete), m (get max)
+<num> is required only for mode i, and represents the number to be inserted
